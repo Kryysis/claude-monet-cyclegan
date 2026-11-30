@@ -1,0 +1,92 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Dataset
+dataset/
+
+# Model checkpoints
+*.pt
+*.pth
+checkpoints/
+checkpoints_controlled/
+checkpoints_smoke*/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Smoke-test outputs
+outputs_smoke*/
+
+# Raw training outputs: ignore by default
+outputs/*
+outputs_controlled/*
+
+# Retain curated plots
+!outputs/plots/
+outputs/plots/*
+!outputs/plots/*.png
+
+# Retain evaluation metrics
+!outputs/metrics/
+outputs/metrics/*
+!outputs/metrics/*.json
+
+# Retain visual comparisons
+!outputs/comparisons/
+outputs/comparisons/*
+!outputs/comparisons/*.png
+!outputs/comparisons/*.csv
+outputs/comparisons/comparison_manifest.csv
+
+# Retain individual comparison images
+!outputs/comparisons/images/
+outputs/comparisons/images/*
+!outputs/comparisons/images/*.png
+
+# Retain final controlled V1 samples
+!outputs_controlled/baseline_v1/
+outputs_controlled/baseline_v1/*
+!outputs_controlled/baseline_v1/epoch_040/
+
+# Retain final controlled V2 samples
+!outputs_controlled/baseline_v2/
+outputs_controlled/baseline_v2/*
+!outputs_controlled/baseline_v2/epoch_040/
+
+# Keep compressed comparison grid; exclude large PNG originals
+outputs/comparisons/controlled_v1_v2_historical_v3_grid.png
+outputs/comparisons/controlled_v1_v2_grid.png
+!outputs/comparisons/controlled_v1_v2_historical_v3_grid.jpg

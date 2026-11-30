@@ -1,0 +1,613 @@
+{
+  "summary": {
+    "count": 100,
+    "evaluation_split": "held-out validation split",
+    "experiment": "baseline_v1",
+    "mean_cycle_mae": 0.2019519805908203,
+    "mean_edge_magnitude_mae": 0.053398310095071795,
+    "mean_edge_similarity": 0.9494403431918679,
+    "note": "Edge similarity measures coarse gradient-magnitude retention, not artistic quality. Compare all experiments using identical images."
+  },
+  "per_image": [
+    {
+      "filename": "00104fd531.jpg",
+      "cycle_mae": 0.10637566447257996,
+      "edge_magnitude_mae": 0.045474350452423096,
+      "edge_similarity_1_over_1_plus_mae": 0.9565036192109885
+    },
+    {
+      "filename": "003c6c30e0.jpg",
+      "cycle_mae": 0.22117865085601807,
+      "edge_magnitude_mae": 0.04393765330314636,
+      "edge_similarity_1_over_1_plus_mae": 0.9579116117096436
+    },
+    {
+      "filename": "00e1798585.jpg",
+      "cycle_mae": 0.1631481647491455,
+      "edge_magnitude_mae": 0.053810298442840576,
+      "edge_similarity_1_over_1_plus_mae": 0.9489373955422972
+    },
+    {
+      "filename": "01135e4771.jpg",
+      "cycle_mae": 0.17592154443264008,
+      "edge_magnitude_mae": 0.06158800795674324,
+      "edge_similarity_1_over_1_plus_mae": 0.9419850191457204
+    },
+    {
+      "filename": "015f79b672.jpg",
+      "cycle_mae": 0.14863863587379456,
+      "edge_magnitude_mae": 0.04720494523644447,
+      "edge_similarity_1_over_1_plus_mae": 0.9549229160431569
+    },
+    {
+      "filename": "016d408833.jpg",
+      "cycle_mae": 0.21676430106163025,
+      "edge_magnitude_mae": 0.05703852325677872,
+      "edge_similarity_1_over_1_plus_mae": 0.9460393145549315
+    },
+    {
+      "filename": "016f524878.jpg",
+      "cycle_mae": 0.2283610999584198,
+      "edge_magnitude_mae": 0.06398079544305801,
+      "edge_similarity_1_over_1_plus_mae": 0.9398665880840308
+    },
+    {
+      "filename": "01971e48e5.jpg",
+      "cycle_mae": 0.17573802173137665,
+      "edge_magnitude_mae": 0.054686784744262695,
+      "edge_similarity_1_over_1_plus_mae": 0.9481487911526995
+    },
+    {
+      "filename": "02c6c1f6a9.jpg",
+      "cycle_mae": 0.11840726435184479,
+      "edge_magnitude_mae": 0.03983885422348976,
+      "edge_similarity_1_over_1_plus_mae": 0.9616874729563363
+    },
+    {
+      "filename": "02cd89f56d.jpg",
+      "cycle_mae": 0.18352572619915009,
+      "edge_magnitude_mae": 0.049347393214702606,
+      "edge_similarity_1_over_1_plus_mae": 0.9529732541065112
+    },
+    {
+      "filename": "0362dd81bb.jpg",
+      "cycle_mae": 0.2166001796722412,
+      "edge_magnitude_mae": 0.05205177888274193,
+      "edge_similarity_1_over_1_plus_mae": 0.9505235579393061
+    },
+    {
+      "filename": "03dde7a28f.jpg",
+      "cycle_mae": 0.2999087870121002,
+      "edge_magnitude_mae": 0.056887753307819366,
+      "edge_similarity_1_over_1_plus_mae": 0.9461742714590329
+    },
+    {
+      "filename": "03e48faafa.jpg",
+      "cycle_mae": 0.24947956204414368,
+      "edge_magnitude_mae": 0.058195922523736954,
+      "edge_similarity_1_over_1_plus_mae": 0.9450045863104981
+    },
+    {
+      "filename": "04838b8b1e.jpg",
+      "cycle_mae": 0.12636899948120117,
+      "edge_magnitude_mae": 0.06219261512160301,
+      "edge_similarity_1_over_1_plus_mae": 0.9414488349511986
+    },
+    {
+      "filename": "049b0ece59.jpg",
+      "cycle_mae": 0.20843438804149628,
+      "edge_magnitude_mae": 0.04740802198648453,
+      "edge_similarity_1_over_1_plus_mae": 0.9547377707719177
+    },
+    {
+      "filename": "04e32c4dc1.jpg",
+      "cycle_mae": 0.10027124732732773,
+      "edge_magnitude_mae": 0.056982822716236115,
+      "edge_similarity_1_over_1_plus_mae": 0.9460891686301944
+    },
+    {
+      "filename": "04f59976b5.jpg",
+      "cycle_mae": 0.2412852942943573,
+      "edge_magnitude_mae": 0.06963802874088287,
+      "edge_similarity_1_over_1_plus_mae": 0.9348957059587187
+    },
+    {
+      "filename": "058af422c6.jpg",
+      "cycle_mae": 0.18539200723171234,
+      "edge_magnitude_mae": 0.038665130734443665,
+      "edge_similarity_1_over_1_plus_mae": 0.9627742093285606
+    },
+    {
+      "filename": "05e88ecd0a.jpg",
+      "cycle_mae": 0.2907502055168152,
+      "edge_magnitude_mae": 0.053942374885082245,
+      "edge_similarity_1_over_1_plus_mae": 0.9488184779637844
+    },
+    {
+      "filename": "06b8114f82.jpg",
+      "cycle_mae": 0.16285787522792816,
+      "edge_magnitude_mae": 0.03037448227405548,
+      "edge_similarity_1_over_1_plus_mae": 0.9705209292382528
+    },
+    {
+      "filename": "06c549794b.jpg",
+      "cycle_mae": 0.1618804931640625,
+      "edge_magnitude_mae": 0.05195901542901993,
+      "edge_similarity_1_over_1_plus_mae": 0.9506073766497172
+    },
+    {
+      "filename": "073e8b3056.jpg",
+      "cycle_mae": 0.18437263369560242,
+      "edge_magnitude_mae": 0.044279832392930984,
+      "edge_similarity_1_over_1_plus_mae": 0.9575977328878742
+    },
+    {
+      "filename": "076c62582d.jpg",
+      "cycle_mae": 0.16014182567596436,
+      "edge_magnitude_mae": 0.05647435039281845,
+      "edge_similarity_1_over_1_plus_mae": 0.9465445134831526
+    },
+    {
+      "filename": "08645ef69b.jpg",
+      "cycle_mae": 0.3024676740169525,
+      "edge_magnitude_mae": 0.04816018417477608,
+      "edge_similarity_1_over_1_plus_mae": 0.9540526487249724
+    },
+    {
+      "filename": "08a203b59d.jpg",
+      "cycle_mae": 0.18435871601104736,
+      "edge_magnitude_mae": 0.052381351590156555,
+      "edge_similarity_1_over_1_plus_mae": 0.9502258838860952
+    },
+    {
+      "filename": "08da1e5774.jpg",
+      "cycle_mae": 0.24508969485759735,
+      "edge_magnitude_mae": 0.06324779987335205,
+      "edge_similarity_1_over_1_plus_mae": 0.9405145255124104
+    },
+    {
+      "filename": "08fd7ac09b.jpg",
+      "cycle_mae": 0.23850491642951965,
+      "edge_magnitude_mae": 0.05781757831573486,
+      "edge_similarity_1_over_1_plus_mae": 0.9453425812721014
+    },
+    {
+      "filename": "099159901a.jpg",
+      "cycle_mae": 0.12146826088428497,
+      "edge_magnitude_mae": 0.0446813590824604,
+      "edge_similarity_1_over_1_plus_mae": 0.9572296770742574
+    },
+    {
+      "filename": "099395535c.jpg",
+      "cycle_mae": 0.2861426770687103,
+      "edge_magnitude_mae": 0.04976632446050644,
+      "edge_similarity_1_over_1_plus_mae": 0.9525929501633783
+    },
+    {
+      "filename": "09ddb5e4c9.jpg",
+      "cycle_mae": 0.14004212617874146,
+      "edge_magnitude_mae": 0.05020628124475479,
+      "edge_similarity_1_over_1_plus_mae": 0.9521938859618627
+    },
+    {
+      "filename": "09e084658a.jpg",
+      "cycle_mae": 0.20093493163585663,
+      "edge_magnitude_mae": 0.06283079832792282,
+      "edge_similarity_1_over_1_plus_mae": 0.9408835362818144
+    },
+    {
+      "filename": "0a2e5f728d.jpg",
+      "cycle_mae": 0.1914626806974411,
+      "edge_magnitude_mae": 0.059209663420915604,
+      "edge_similarity_1_over_1_plus_mae": 0.9441001480012117
+    },
+    {
+      "filename": "0a44c8287d.jpg",
+      "cycle_mae": 0.2827671766281128,
+      "edge_magnitude_mae": 0.05998609960079193,
+      "edge_similarity_1_over_1_plus_mae": 0.9434085978831386
+    },
+    {
+      "filename": "0a49020ae5.jpg",
+      "cycle_mae": 0.27467578649520874,
+      "edge_magnitude_mae": 0.05604521930217743,
+      "edge_similarity_1_over_1_plus_mae": 0.9469291482241533
+    },
+    {
+      "filename": "0abbeddf71.jpg",
+      "cycle_mae": 0.17358748614788055,
+      "edge_magnitude_mae": 0.05540043115615845,
+      "edge_similarity_1_over_1_plus_mae": 0.9475076667388993
+    },
+    {
+      "filename": "0b4dbff7c8.jpg",
+      "cycle_mae": 0.18073956668376923,
+      "edge_magnitude_mae": 0.061654988676309586,
+      "edge_similarity_1_over_1_plus_mae": 0.9419255885066936
+    },
+    {
+      "filename": "0c64451f58.jpg",
+      "cycle_mae": 0.18355867266654968,
+      "edge_magnitude_mae": 0.041730672121047974,
+      "edge_similarity_1_over_1_plus_mae": 0.9599410161975158
+    },
+    {
+      "filename": "0c64b00832.jpg",
+      "cycle_mae": 0.31588923931121826,
+      "edge_magnitude_mae": 0.11115814000368118,
+      "edge_similarity_1_over_1_plus_mae": 0.8999619082092915
+    },
+    {
+      "filename": "0cecce2e24.jpg",
+      "cycle_mae": 0.11833089590072632,
+      "edge_magnitude_mae": 0.057087138295173645,
+      "edge_similarity_1_over_1_plus_mae": 0.9459958065640252
+    },
+    {
+      "filename": "0d2ed7fb8e.jpg",
+      "cycle_mae": 0.2269262969493866,
+      "edge_magnitude_mae": 0.0425892248749733,
+      "edge_similarity_1_over_1_plus_mae": 0.9591505226997904
+    },
+    {
+      "filename": "0d3752b4ad.jpg",
+      "cycle_mae": 0.23369984328746796,
+      "edge_magnitude_mae": 0.05379270017147064,
+      "edge_similarity_1_over_1_plus_mae": 0.9489532427367189
+    },
+    {
+      "filename": "0d859e1630.jpg",
+      "cycle_mae": 0.2622595429420471,
+      "edge_magnitude_mae": 0.05344962701201439,
+      "edge_similarity_1_over_1_plus_mae": 0.9492622849337201
+    },
+    {
+      "filename": "0df35db4a2.jpg",
+      "cycle_mae": 0.387664258480072,
+      "edge_magnitude_mae": 0.02353934943675995,
+      "edge_similarity_1_over_1_plus_mae": 0.9770020083256072
+    },
+    {
+      "filename": "0e13d9c6f4.jpg",
+      "cycle_mae": 0.11219137907028198,
+      "edge_magnitude_mae": 0.055849589407444,
+      "edge_similarity_1_over_1_plus_mae": 0.9471045971246838
+    },
+    {
+      "filename": "0e441b3c17.jpg",
+      "cycle_mae": 0.10541471093893051,
+      "edge_magnitude_mae": 0.04396534338593483,
+      "edge_similarity_1_over_1_plus_mae": 0.9578862041115845
+    },
+    {
+      "filename": "0e4ec46846.jpg",
+      "cycle_mae": 0.13829317688941956,
+      "edge_magnitude_mae": 0.045022618025541306,
+      "edge_similarity_1_over_1_plus_mae": 0.9569170874879179
+    },
+    {
+      "filename": "0eddbbb35c.jpg",
+      "cycle_mae": 0.19922268390655518,
+      "edge_magnitude_mae": 0.03832515329122543,
+      "edge_similarity_1_over_1_plus_mae": 0.9630894492252793
+    },
+    {
+      "filename": "0f1e6530bc.jpg",
+      "cycle_mae": 0.24913780391216278,
+      "edge_magnitude_mae": 0.06427120417356491,
+      "edge_similarity_1_over_1_plus_mae": 0.9396101257635048
+    },
+    {
+      "filename": "0f58899ce1.jpg",
+      "cycle_mae": 0.21436238288879395,
+      "edge_magnitude_mae": 0.05858677998185158,
+      "edge_similarity_1_over_1_plus_mae": 0.9446556663187726
+    },
+    {
+      "filename": "1076bdc405.jpg",
+      "cycle_mae": 0.1445036232471466,
+      "edge_magnitude_mae": 0.06128966808319092,
+      "edge_similarity_1_over_1_plus_mae": 0.9422498212067899
+    },
+    {
+      "filename": "10ab9fcfcb.jpg",
+      "cycle_mae": 0.208065927028656,
+      "edge_magnitude_mae": 0.05260642617940903,
+      "edge_similarity_1_over_1_plus_mae": 0.9500227009155247
+    },
+    {
+      "filename": "115f43bae3.jpg",
+      "cycle_mae": 0.2096283733844757,
+      "edge_magnitude_mae": 0.065494105219841,
+      "edge_similarity_1_over_1_plus_mae": 0.938531705713822
+    },
+    {
+      "filename": "117281b37b.jpg",
+      "cycle_mae": 0.24626968801021576,
+      "edge_magnitude_mae": 0.045909635722637177,
+      "edge_similarity_1_over_1_plus_mae": 0.9561055428168826
+    },
+    {
+      "filename": "12193672ba.jpg",
+      "cycle_mae": 0.19831381738185883,
+      "edge_magnitude_mae": 0.03901011496782303,
+      "edge_similarity_1_over_1_plus_mae": 0.9624545378280257
+    },
+    {
+      "filename": "123714f71c.jpg",
+      "cycle_mae": 0.2052062600851059,
+      "edge_magnitude_mae": 0.06719456613063812,
+      "edge_similarity_1_over_1_plus_mae": 0.9370362553716258
+    },
+    {
+      "filename": "13671d11f9.jpg",
+      "cycle_mae": 0.22032642364501953,
+      "edge_magnitude_mae": 0.07393693923950195,
+      "edge_similarity_1_over_1_plus_mae": 0.931153369869315
+    },
+    {
+      "filename": "141ade2afb.jpg",
+      "cycle_mae": 0.17991825938224792,
+      "edge_magnitude_mae": 0.04224824905395508,
+      "edge_similarity_1_over_1_plus_mae": 0.9594643127562904
+    },
+    {
+      "filename": "14a95bb688.jpg",
+      "cycle_mae": 0.26998865604400635,
+      "edge_magnitude_mae": 0.0529988557100296,
+      "edge_similarity_1_over_1_plus_mae": 0.9496686483345769
+    },
+    {
+      "filename": "159e0baf13.jpg",
+      "cycle_mae": 0.3109256625175476,
+      "edge_magnitude_mae": 0.02648342028260231,
+      "edge_similarity_1_over_1_plus_mae": 0.9741998557801244
+    },
+    {
+      "filename": "15cb21df1a.jpg",
+      "cycle_mae": 0.3797217309474945,
+      "edge_magnitude_mae": 0.04544159770011902,
+      "edge_similarity_1_over_1_plus_mae": 0.9565335856157947
+    },
+    {
+      "filename": "176d0e5c75.jpg",
+      "cycle_mae": 0.21695753931999207,
+      "edge_magnitude_mae": 0.05600077658891678,
+      "edge_similarity_1_over_1_plus_mae": 0.94696900056285
+    },
+    {
+      "filename": "1779a8225f.jpg",
+      "cycle_mae": 0.18063786625862122,
+      "edge_magnitude_mae": 0.036073893308639526,
+      "edge_similarity_1_over_1_plus_mae": 0.9651821230690026
+    },
+    {
+      "filename": "17dbf8cf56.jpg",
+      "cycle_mae": 0.25500351190567017,
+      "edge_magnitude_mae": 0.0470791757106781,
+      "edge_similarity_1_over_1_plus_mae": 0.9550376162540676
+    },
+    {
+      "filename": "18b2d7a2ef.jpg",
+      "cycle_mae": 0.2349390685558319,
+      "edge_magnitude_mae": 0.05602148920297623,
+      "edge_similarity_1_over_1_plus_mae": 0.9469504268845343
+    },
+    {
+      "filename": "18ea7c98b1.jpg",
+      "cycle_mae": 0.2073148787021637,
+      "edge_magnitude_mae": 0.06842182576656342,
+      "edge_similarity_1_over_1_plus_mae": 0.9359599138500633
+    },
+    {
+      "filename": "1960283fd5.jpg",
+      "cycle_mae": 0.12626677751541138,
+      "edge_magnitude_mae": 0.05314803868532181,
+      "edge_similarity_1_over_1_plus_mae": 0.9495341236625496
+    },
+    {
+      "filename": "196a6875a7.jpg",
+      "cycle_mae": 0.1530318260192871,
+      "edge_magnitude_mae": 0.05621815472841263,
+      "edge_similarity_1_over_1_plus_mae": 0.9467741067726031
+    },
+    {
+      "filename": "1998700449.jpg",
+      "cycle_mae": 0.10300344228744507,
+      "edge_magnitude_mae": 0.04604129120707512,
+      "edge_similarity_1_over_1_plus_mae": 0.9559852067082878
+    },
+    {
+      "filename": "19e7940d94.jpg",
+      "cycle_mae": 0.2308613508939743,
+      "edge_magnitude_mae": 0.057256121188402176,
+      "edge_similarity_1_over_1_plus_mae": 0.9458446065802449
+    },
+    {
+      "filename": "1a8c9e6c4c.jpg",
+      "cycle_mae": 0.18086028099060059,
+      "edge_magnitude_mae": 0.042009033262729645,
+      "edge_similarity_1_over_1_plus_mae": 0.9596845786152244
+    },
+    {
+      "filename": "1b72549327.jpg",
+      "cycle_mae": 0.20009195804595947,
+      "edge_magnitude_mae": 0.042840421199798584,
+      "edge_similarity_1_over_1_plus_mae": 0.9589194853508745
+    },
+    {
+      "filename": "1baa6a3895.jpg",
+      "cycle_mae": 0.17947034537792206,
+      "edge_magnitude_mae": 0.06512998044490814,
+      "edge_similarity_1_over_1_plus_mae": 0.938852551669137
+    },
+    {
+      "filename": "1bba0654b7.jpg",
+      "cycle_mae": 0.12239905446767807,
+      "edge_magnitude_mae": 0.04916364327073097,
+      "edge_similarity_1_over_1_plus_mae": 0.9531401573185809
+    },
+    {
+      "filename": "1be016515b.jpg",
+      "cycle_mae": 0.154657781124115,
+      "edge_magnitude_mae": 0.05408582091331482,
+      "edge_similarity_1_over_1_plus_mae": 0.9486893573177447
+    },
+    {
+      "filename": "1c0ea0fe1b.jpg",
+      "cycle_mae": 0.10739888995885849,
+      "edge_magnitude_mae": 0.04053516685962677,
+      "edge_similarity_1_over_1_plus_mae": 0.9610439241741695
+    },
+    {
+      "filename": "1c5ce714cc.jpg",
+      "cycle_mae": 0.19506722688674927,
+      "edge_magnitude_mae": 0.07390967011451721,
+      "edge_similarity_1_over_1_plus_mae": 0.9311770140717368
+    },
+    {
+      "filename": "1c64f657f4.jpg",
+      "cycle_mae": 0.42464733123779297,
+      "edge_magnitude_mae": 0.04358966648578644,
+      "edge_similarity_1_over_1_plus_mae": 0.9582310290283235
+    },
+    {
+      "filename": "1c7b3cdedc.jpg",
+      "cycle_mae": 0.19516466557979584,
+      "edge_magnitude_mae": 0.05314664542675018,
+      "edge_similarity_1_over_1_plus_mae": 0.949535379847111
+    },
+    {
+      "filename": "1d584ad062.jpg",
+      "cycle_mae": 0.27652406692504883,
+      "edge_magnitude_mae": 0.09086228162050247,
+      "edge_similarity_1_over_1_plus_mae": 0.9167060011594458
+    },
+    {
+      "filename": "1dc3a7de89.jpg",
+      "cycle_mae": 0.19636008143424988,
+      "edge_magnitude_mae": 0.05128278583288193,
+      "edge_similarity_1_over_1_plus_mae": 0.9512188475603612
+    },
+    {
+      "filename": "2022ef77f2.jpg",
+      "cycle_mae": 0.14619629085063934,
+      "edge_magnitude_mae": 0.04192473739385605,
+      "edge_similarity_1_over_1_plus_mae": 0.9597622209270877
+    },
+    {
+      "filename": "2066a2e091.jpg",
+      "cycle_mae": 0.2733721137046814,
+      "edge_magnitude_mae": 0.07266663014888763,
+      "edge_similarity_1_over_1_plus_mae": 0.9322560914020404
+    },
+    {
+      "filename": "209bdb1587.jpg",
+      "cycle_mae": 0.20567309856414795,
+      "edge_magnitude_mae": 0.040002305060625076,
+      "edge_similarity_1_over_1_plus_mae": 0.9615363303850627
+    },
+    {
+      "filename": "20d336b6c2.jpg",
+      "cycle_mae": 0.19646382331848145,
+      "edge_magnitude_mae": 0.06785865128040314,
+      "edge_similarity_1_over_1_plus_mae": 0.93645352669191
+    },
+    {
+      "filename": "20d927a07b.jpg",
+      "cycle_mae": 0.16723322868347168,
+      "edge_magnitude_mae": 0.0613132044672966,
+      "edge_similarity_1_over_1_plus_mae": 0.9422289252510795
+    },
+    {
+      "filename": "21243b9607.jpg",
+      "cycle_mae": 0.1706271767616272,
+      "edge_magnitude_mae": 0.07486309856176376,
+      "edge_similarity_1_over_1_plus_mae": 0.9303510385071965
+    },
+    {
+      "filename": "21630a4fa1.jpg",
+      "cycle_mae": 0.19561807811260223,
+      "edge_magnitude_mae": 0.05596892535686493,
+      "edge_similarity_1_over_1_plus_mae": 0.9469975640259014
+    },
+    {
+      "filename": "2236c207aa.jpg",
+      "cycle_mae": 0.2055242508649826,
+      "edge_magnitude_mae": 0.04880271479487419,
+      "edge_similarity_1_over_1_plus_mae": 0.9534681650739061
+    },
+    {
+      "filename": "22d49f3bb9.jpg",
+      "cycle_mae": 0.13811719417572021,
+      "edge_magnitude_mae": 0.0315791517496109,
+      "edge_similarity_1_over_1_plus_mae": 0.9693875630424955
+    },
+    {
+      "filename": "235a2feea2.jpg",
+      "cycle_mae": 0.18686018884181976,
+      "edge_magnitude_mae": 0.03678079694509506,
+      "edge_similarity_1_over_1_plus_mae": 0.964524037237697
+    },
+    {
+      "filename": "23a2a896cb.jpg",
+      "cycle_mae": 0.17030766606330872,
+      "edge_magnitude_mae": 0.05846579745411873,
+      "edge_similarity_1_over_1_plus_mae": 0.9447636403606579
+    },
+    {
+      "filename": "23d0cd1621.jpg",
+      "cycle_mae": 0.19081544876098633,
+      "edge_magnitude_mae": 0.04814939945936203,
+      "edge_similarity_1_over_1_plus_mae": 0.9540624652514255
+    },
+    {
+      "filename": "23e044ebbf.jpg",
+      "cycle_mae": 0.29168909788131714,
+      "edge_magnitude_mae": 0.03860265761613846,
+      "edge_similarity_1_over_1_plus_mae": 0.9628321212803927
+    },
+    {
+      "filename": "244cb6321d.jpg",
+      "cycle_mae": 0.1800071895122528,
+      "edge_magnitude_mae": 0.044088657945394516,
+      "edge_similarity_1_over_1_plus_mae": 0.9577730706967412
+    },
+    {
+      "filename": "24ad0a8279.jpg",
+      "cycle_mae": 0.14522244036197662,
+      "edge_magnitude_mae": 0.061775658279657364,
+      "edge_similarity_1_over_1_plus_mae": 0.9418185397282988
+    },
+    {
+      "filename": "25b6be053f.jpg",
+      "cycle_mae": 0.13651099801063538,
+      "edge_magnitude_mae": 0.05536120384931564,
+      "edge_similarity_1_over_1_plus_mae": 0.9475428851777082
+    },
+    {
+      "filename": "25cb295b1f.jpg",
+      "cycle_mae": 0.28079235553741455,
+      "edge_magnitude_mae": 0.07377010583877563,
+      "edge_similarity_1_over_1_plus_mae": 0.9312980446767513
+    },
+    {
+      "filename": "26182c3d72.jpg",
+      "cycle_mae": 0.16921266913414001,
+      "edge_magnitude_mae": 0.055240195244550705,
+      "edge_similarity_1_over_1_plus_mae": 0.9476515437020964
+    },
+    {
+      "filename": "26494a01e1.jpg",
+      "cycle_mae": 0.18246948719024658,
+      "edge_magnitude_mae": 0.05274857208132744,
+      "edge_similarity_1_over_1_plus_mae": 0.9498944254305267
+    },
+    {
+      "filename": "26892fcc02.jpg",
+      "cycle_mae": 0.15396374464035034,
+      "edge_magnitude_mae": 0.05772373080253601,
+      "edge_similarity_1_over_1_plus_mae": 0.9454264576641968
+    }
+  ]
+}

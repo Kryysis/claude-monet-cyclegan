@@ -1,0 +1,193 @@
+{
+  "summary": {
+    "count": 30,
+    "evaluation_split": "held-out validation split",
+    "experiment": "baseline_v3",
+    "mean_cycle_mae": 0.16885682592789333,
+    "mean_edge_magnitude_mae": 0.04247499828537305,
+    "mean_edge_similarity": 0.9593175526088291,
+    "note": "Edge similarity measures coarse gradient-magnitude retention, not artistic quality. Compare all experiments using identical images."
+  },
+  "per_image": [
+    {
+      "filename": "00104fd531.jpg",
+      "cycle_mae": 0.08314725756645203,
+      "edge_magnitude_mae": 0.03016277402639389,
+      "edge_similarity_1_over_1_plus_mae": 0.970720380519573
+    },
+    {
+      "filename": "003c6c30e0.jpg",
+      "cycle_mae": 0.15699277818202972,
+      "edge_magnitude_mae": 0.03334766626358032,
+      "edge_similarity_1_over_1_plus_mae": 0.9677285125303857
+    },
+    {
+      "filename": "00e1798585.jpg",
+      "cycle_mae": 0.13116757571697235,
+      "edge_magnitude_mae": 0.03881046921014786,
+      "edge_similarity_1_over_1_plus_mae": 0.9626395089763996
+    },
+    {
+      "filename": "01135e4771.jpg",
+      "cycle_mae": 0.16474324464797974,
+      "edge_magnitude_mae": 0.049052491784095764,
+      "edge_similarity_1_over_1_plus_mae": 0.9532411464933719
+    },
+    {
+      "filename": "015f79b672.jpg",
+      "cycle_mae": 0.1551596224308014,
+      "edge_magnitude_mae": 0.0352165587246418,
+      "edge_similarity_1_over_1_plus_mae": 0.9659814572826891
+    },
+    {
+      "filename": "016d408833.jpg",
+      "cycle_mae": 0.16185174882411957,
+      "edge_magnitude_mae": 0.041332170367240906,
+      "edge_similarity_1_over_1_plus_mae": 0.9603083708124905
+    },
+    {
+      "filename": "016f524878.jpg",
+      "cycle_mae": 0.21859489381313324,
+      "edge_magnitude_mae": 0.057652123272418976,
+      "edge_similarity_1_over_1_plus_mae": 0.9454904670412414
+    },
+    {
+      "filename": "01971e48e5.jpg",
+      "cycle_mae": 0.15493279695510864,
+      "edge_magnitude_mae": 0.04058190807700157,
+      "edge_similarity_1_over_1_plus_mae": 0.9610007556714136
+    },
+    {
+      "filename": "02c6c1f6a9.jpg",
+      "cycle_mae": 0.0926872044801712,
+      "edge_magnitude_mae": 0.030072491616010666,
+      "edge_similarity_1_over_1_plus_mae": 0.9708054609158313
+    },
+    {
+      "filename": "02cd89f56d.jpg",
+      "cycle_mae": 0.15741249918937683,
+      "edge_magnitude_mae": 0.03597480431199074,
+      "edge_similarity_1_over_1_plus_mae": 0.9652744408819072
+    },
+    {
+      "filename": "0362dd81bb.jpg",
+      "cycle_mae": 0.1957848072052002,
+      "edge_magnitude_mae": 0.03532637655735016,
+      "edge_similarity_1_over_1_plus_mae": 0.9658789949167365
+    },
+    {
+      "filename": "03dde7a28f.jpg",
+      "cycle_mae": 0.20060357451438904,
+      "edge_magnitude_mae": 0.044338010251522064,
+      "edge_similarity_1_over_1_plus_mae": 0.9575443871464149
+    },
+    {
+      "filename": "03e48faafa.jpg",
+      "cycle_mae": 0.20993459224700928,
+      "edge_magnitude_mae": 0.0442119836807251,
+      "edge_similarity_1_over_1_plus_mae": 0.957659953752989
+    },
+    {
+      "filename": "04838b8b1e.jpg",
+      "cycle_mae": 0.13229745626449585,
+      "edge_magnitude_mae": 0.048346277326345444,
+      "edge_similarity_1_over_1_plus_mae": 0.9538832937436993
+    },
+    {
+      "filename": "049b0ece59.jpg",
+      "cycle_mae": 0.1853536069393158,
+      "edge_magnitude_mae": 0.03733530640602112,
+      "edge_similarity_1_over_1_plus_mae": 0.964008449172164
+    },
+    {
+      "filename": "04e32c4dc1.jpg",
+      "cycle_mae": 0.11948230117559433,
+      "edge_magnitude_mae": 0.04514387622475624,
+      "edge_similarity_1_over_1_plus_mae": 0.956806065411947
+    },
+    {
+      "filename": "04f59976b5.jpg",
+      "cycle_mae": 0.1832830309867859,
+      "edge_magnitude_mae": 0.05306261032819748,
+      "edge_similarity_1_over_1_plus_mae": 0.9496111534036329
+    },
+    {
+      "filename": "058af422c6.jpg",
+      "cycle_mae": 0.21905623376369476,
+      "edge_magnitude_mae": 0.03426739573478699,
+      "edge_similarity_1_over_1_plus_mae": 0.9668679532236033
+    },
+    {
+      "filename": "05e88ecd0a.jpg",
+      "cycle_mae": 0.28912684321403503,
+      "edge_magnitude_mae": 0.04566658288240433,
+      "edge_similarity_1_over_1_plus_mae": 0.9563277782517221
+    },
+    {
+      "filename": "06b8114f82.jpg",
+      "cycle_mae": 0.09854882210493088,
+      "edge_magnitude_mae": 0.02624645084142685,
+      "edge_similarity_1_over_1_plus_mae": 0.9744248071991799
+    },
+    {
+      "filename": "06c549794b.jpg",
+      "cycle_mae": 0.1756606101989746,
+      "edge_magnitude_mae": 0.044867806136608124,
+      "edge_similarity_1_over_1_plus_mae": 0.9570588682385511
+    },
+    {
+      "filename": "073e8b3056.jpg",
+      "cycle_mae": 0.18984489142894745,
+      "edge_magnitude_mae": 0.03748667985200882,
+      "edge_similarity_1_over_1_plus_mae": 0.9638677964931983
+    },
+    {
+      "filename": "076c62582d.jpg",
+      "cycle_mae": 0.12103605270385742,
+      "edge_magnitude_mae": 0.04859946668148041,
+      "edge_similarity_1_over_1_plus_mae": 0.9536529740614079
+    },
+    {
+      "filename": "08645ef69b.jpg",
+      "cycle_mae": 0.23001563549041748,
+      "edge_magnitude_mae": 0.0379328690469265,
+      "edge_similarity_1_over_1_plus_mae": 0.9634534465781414
+    },
+    {
+      "filename": "08a203b59d.jpg",
+      "cycle_mae": 0.14070609211921692,
+      "edge_magnitude_mae": 0.05744006112217903,
+      "edge_similarity_1_over_1_plus_mae": 0.9456800784895341
+    },
+    {
+      "filename": "08da1e5774.jpg",
+      "cycle_mae": 0.15276898443698883,
+      "edge_magnitude_mae": 0.04610639810562134,
+      "edge_similarity_1_over_1_plus_mae": 0.9559257087146061
+    },
+    {
+      "filename": "08fd7ac09b.jpg",
+      "cycle_mae": 0.24413971602916718,
+      "edge_magnitude_mae": 0.05360834300518036,
+      "edge_similarity_1_over_1_plus_mae": 0.9491192876735631
+    },
+    {
+      "filename": "099159901a.jpg",
+      "cycle_mae": 0.11624038219451904,
+      "edge_magnitude_mae": 0.04080064594745636,
+      "edge_similarity_1_over_1_plus_mae": 0.9607987887917624
+    },
+    {
+      "filename": "099395535c.jpg",
+      "cycle_mae": 0.2603732943534851,
+      "edge_magnitude_mae": 0.04142992943525314,
+      "edge_similarity_1_over_1_plus_mae": 0.9602182266283438
+    },
+    {
+      "filename": "09ddb5e4c9.jpg",
+      "cycle_mae": 0.12475822865962982,
+      "edge_magnitude_mae": 0.05982942134141922,
+      "edge_similarity_1_over_1_plus_mae": 0.9435480652483741
+    }
+  ]
+}
