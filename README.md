@@ -6,9 +6,9 @@ This repository consolidates the source code from the V2-backup and V3 archives 
 
 - **V1** is a distinct generator topology: three downsampling stages and three upsampling stages, with nine residual blocks.
 - **V2** has two downsampling stages and two upsampling stages, with nine residual blocks.
-- **V3 uses the same generator topology as V2.** V3 is distinguished by its training protocol (training-only augmentation, deterministic 90/10 holdout, replay pools, and a 40-epoch learning-rate schedule), not by a third distinct generator architecture.
+- **V3 uses the same generator topology as V2.** V3 is retained as an explicit versioned alias for experiment traceability. It is not an independent generator architecture.
 
-The V3 generator module is kept as an explicit versioned alias for experiment traceability. It is not an independent architecture. Do not describe V2 and V3 as different generator architectures in the report.
+The architectural comparison is therefore V1 vs V2. Do not describe V2 and V3 as different generator architectures in the report.
 
 ## Requirements
 
@@ -99,6 +99,8 @@ python -m pytest -q
 
 A CPU-only machine should report `CUDA available: False`; this is expected. The environment verification script checks model construction and tensor execution. It is not a full training run.
 
+The repository includes a `pytest.ini` configuration so the standard test command discovers the project test suite without attempting to run the separate CUDA smoke test on CPU-only installations.
+
 ### Optional: install FID support
 
 FID is not required for ordinary training or structural evaluation. To enable it:
@@ -115,73 +117,117 @@ The dataset is not included in this repository. Place your 256x256 RGB images in
 
 ```text
 dataset/
-  monet/
-    *.jpg
-  photo/
-    *.jpg
+├── monet/
+│   └── *.jpg
+└── photo/
+    └── *.jpg
 ```
 
 The loader supports JPG/JPEG/PNG/WEBP/BMP and verifies all images before training. Default mode expects 256x256. Use `--allow-resize` only if you deliberately want non-256 images resized.
 
 ## Controlled architecture comparison
 
-The comparison presets `baseline_v1`, `baseline_v2`, and `baseline_v3` all use the **same V3-style training protocol**:
+The primary controlled architectural comparison is **V1 vs V2**. Both runs use fresh initialization and share the same training configuration and learning-rate schedule.
 
-- deterministic 90/10 train/validation split (seed 42);
-- training-only resize 286 → random crop 256 → random horizontal flip;
-- 50-image replay pools;
-- batch size 1;
-- Adam, LR 2e-4, betas (0.5, 0.999);
-- LSGAN adversarial objective and cycle L1 weight 10;
-- 40 epochs by default, with the same LR schedule;
-- fresh initialization for every run.
+The controlled V1/V2 configuration includes:
 
-Run one at a time, from the project root:
+- Deterministic 90/10 train/validation split (seed 42).
+- Training-only resize 286 → random crop 256 → random horizontal flip.
+- 50-image replay pools.
+- Batch size 1.
+- Adam, initial LR 2e-4, betas (0.5, 0.999).
+- LSGAN adversarial objective and cycle L1 weight 10.
+- No identity or structure loss.
+- 40 epochs, with the same legacy learning-rate scheduler for both runs.
+- Fresh model initialization for each run.
+
+Run the experiments one at a time, from the project root:
 
 ```powershell
-python scripts/train.py --experiment baseline_v1 --model-version v1 --seed 42
-python scripts/train.py --experiment baseline_v2 --model-version v2 --seed 42
-python scripts/train.py --experiment baseline_v3 --model-version v3 --seed 42
+python scripts/train.py --experiment baseline_v1 --model-version v1 --seed 42 --checkpoint-root checkpoints_controlled
+python scripts/train.py --experiment baseline_v2 --model-version v2 --seed 42 --checkpoint-root checkpoints_controlled
 ```
 
-**Interpretation warning:** V2 and V3 have identical generator topology. These two runs therefore compare repeatability / run variation under the same architecture and protocol, not two architecture variants. For a clean architecture study, the meaningful architectural comparison is V1 vs V2. V3 is retained as the named V3 reference/protocol run from the prior project history.
+### The `baseline_v3` preset
 
-Each run writes:
+The current code also provides a `baseline_v3` training preset:
 
-- `checkpoints/<experiment>/latest.pt`
-- `checkpoints/<experiment>/history.csv`
-- `checkpoints/<experiment>/validation_manifest.txt`
+```powershell
+python scripts/train.py --experiment baseline_v3 --model-version v3 --seed 42 --checkpoint-root checkpoints_v3_new
+```
+
+It shares the deterministic split, training augmentation, replay-buffer configuration, and baseline loss configuration used by the other baseline presets. However, it uses a **separate corrected learning-rate scheduler**. V1 and V2 use the legacy scheduler, while the V3 preset uses the corrected V3-specific schedule.
+
+Consequently, the V3 preset should not be treated as an exact scheduler-controlled counterpart to V1 and V2. It is retained as a separate experiment configuration and versioned reference.
+
+### Historical V3 checkpoint
+
+The historical V3 checkpoint was trained under a different protocol from the controlled V1/V2 runs. Its results are retained for reference and visual comparison, not as part of the controlled architectural comparison.
+
+**Interpretation warning:** V2 and V3 have identical generator topology. A difference in their output does not establish that one generator architecture is superior. Comparisons involving the historical V3 checkpoint are descriptive because its training history and protocol differ from the controlled V1/V2 experiments.
+
+Each training run writes its artifacts under the selected checkpoint root:
+
+- `<checkpoint-root>/<experiment>/latest.pt`
+- `<checkpoint-root>/<experiment>/history.csv`
+- `<checkpoint-root>/<experiment>/validation_manifest.txt`
 - `outputs/<experiment>/epoch_NNN/`
 
-The script refuses to overwrite an existing checkpoint. Back up or choose a different `--checkpoint-root` for a fresh run. Resume only with the same experiment and `--model-version`.
+The default checkpoint root is `checkpoints`. The V1/V2 examples above explicitly use `checkpoints_controlled`, while the new V3 example uses `checkpoints_v3_new`.
+
+The script refuses to overwrite an existing checkpoint. Back up or choose a different `--checkpoint-root` for a fresh run. Resume only with the same experiment and `--model-version`, using the original training configuration.
 
 ## Evaluation
 
-After each run:
+After training, evaluate the corresponding controlled checkpoints:
 
 ```powershell
-python scripts/evaluate.py --checkpoint checkpoints\baseline_v1\latest.pt --data-root dataset --limit 100 --output outputs\metrics\baseline_v1.json
-python scripts/evaluate.py --checkpoint checkpoints\baseline_v2\latest.pt --data-root dataset --limit 100 --output outputs\metrics\baseline_v2.json
-python scripts/evaluate.py --checkpoint checkpoints\baseline_v3\latest.pt --data-root dataset --limit 100 --output outputs\metrics\baseline_v3.json
+python scripts/evaluate.py --checkpoint checkpoints_controlled\baseline_v1\latest.pt --data-root dataset --limit 100 --output outputs\metrics\baseline_v1.json
+python scripts/evaluate.py --checkpoint checkpoints_controlled\baseline_v2\latest.pt --data-root dataset --limit 100 --output outputs\metrics\baseline_v2.json
 ```
 
-All controlled runs use the same deterministic held-out split. Metrics include:
+If you have a historical V3 checkpoint available, you can evaluate it separately:
 
-- cycle MAE (reconstruction error);
-- coarse edge magnitude MAE;
-- coarse edge similarity.
+```powershell
+python scripts/evaluate.py --checkpoint checkpoints\baseline_v3\latest.pt --data-root dataset --limit 100 --output outputs\metrics\historical_v3.json
+```
 
-Cycle MAE and edge-magnitude retention are evaluated on up to 704 held-out photos (subject to the configured evaluation limit and available validation data). FID uses the held-out Monet set as its reference distribution, which contains approximately 30 images.
+The V3 command assumes that the checkpoint at that location is the historical V3 checkpoint. A newly trained `baseline_v3` run should be evaluated using its own checkpoint path and interpreted according to its training configuration and provenance.
+
+The evaluation reports:
+
+- Cycle MAE (reconstruction error).
+- Coarse edge magnitude MAE.
+- Coarse edge similarity.
+
+Cycle MAE and edge-magnitude retention are evaluated on up to 704 held-out photos, subject to the configured evaluation limit and available validation data. FID uses the held-out Monet set as its reference distribution, which contains approximately 30 images.
 
 These metrics do not measure Monet-style realism or artistic quality. Use fixed-input visual comparisons and report artifacts, colour coherence, and style strength separately.
+
+### Visual comparison
+
+To generate a side-by-side comparison using the controlled V1/V2 checkpoints and the historical V3 checkpoint:
+
+```powershell
+python analysis/compare_models.py `
+  --v1-checkpoint checkpoints_controlled\baseline_v1\latest.pt `
+  --v2-checkpoint checkpoints_controlled\baseline_v2\latest.pt `
+  --historical-v3-checkpoint checkpoints\baseline_v3\latest.pt `
+  --num-images 20 `
+  --seed 43
+```
+
+The script saves a comparison grid, individual images, and a CSV manifest under `outputs/comparisons/`. The historical V3 comparison is descriptive, not a controlled architectural comparison.
 
 ## Results and provenance
 
 The original `history v1.csv`, `history v2.csv`, and `history v3.csv` files are retained under `historical_results/`. They document previous runs and should not be overwritten by retraining. The previous runs used different training protocols, so do not claim they form a perfectly controlled comparison.
 
-Controlled V1/V2 histories and validation manifests are stored under `results/controlled_histories/` so the training plots and split provenance can be inspected without distributing model checkpoints.
+The controlled V1/V2 histories and validation manifests are stored under `results/controlled_histories/`. These files allow the training curves, held-out split, and experiment provenance to be inspected without distributing model checkpoints.
 
-Training-curve plots are stored under `outputs/plots/`. Selected evaluation summaries and visual comparison artifacts are stored under `outputs/` where included in the repository. Dataset files and model checkpoints are not distributed; train your own checkpoints using the commands above.
+Training-curve plots are stored under `outputs/plots/`. Selected evaluation summaries and visual comparison artifacts are stored under `outputs/` where included in the repository.
+
+Dataset files and model checkpoints are not distributed. Users must supply the dataset and train their own checkpoints to reproduce the experiments.
 
 The original README and implementation notes are retained under `docs/` for provenance. Treat those as historical reference material; this root README describes the consolidated project.
 
@@ -196,8 +242,10 @@ Useful files:
 - `training/trainer.py`
 - `scripts/train.py`
 - `evaluation/evaluate.py`
+- `analysis/compare_models.py`
+- `analysis/plot_training.py`
 
-Identity and structure loss experiment modes are present in the trainer, but this package does not claim they were trained. They must be run as separate controlled experiments before being reported as results.
+Identity and structure loss experiment modes are present in the trainer, but this package does not claim they were trained. They must be run as separate experiments before being reported as results.
 
 ## Reproducibility and limitations
 

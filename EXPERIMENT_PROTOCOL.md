@@ -40,7 +40,7 @@ python scripts/evaluate.py --checkpoint checkpoints\baseline_v2\latest.pt --data
 python scripts/evaluate.py --checkpoint checkpoints\baseline_v3\latest.pt --data-root dataset --limit 100 --output outputs\metrics\baseline_v3.json
 ```
 
-Evaluation returns up to 30 examples because the held-out Monet set is the smaller domain. It reports photo-to-Monet-to-photo cycle MAE and edge-magnitude retention for the photo-to-Monet output. It does not directly score Monet artistic style or human perceptual quality. Compare exact per-image filenames and fixed sample outputs.
+Cycle MAE and edge-magnitude retention are evaluated on up to 704 held-out photos (subject to the configured evaluation limit and available validation data). FID uses the held-out Monet set as its reference distribution, which contains approximately 30 images. Neither metric directly measures artistic style quality or human perceptual preference. Compare exact per-image filenames and fixed sample outputs.
 
 ## Report the limitations
 

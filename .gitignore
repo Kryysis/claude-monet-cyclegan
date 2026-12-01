@@ -2,6 +2,7 @@
 .venv/
 venv/
 env/
+.venv-*/
 
 # Python cache
 __pycache__/
@@ -67,14 +68,12 @@ outputs/metrics/*
 # Retain visual comparisons
 !outputs/comparisons/
 outputs/comparisons/*
-!outputs/comparisons/*.png
 !outputs/comparisons/*.csv
-outputs/comparisons/comparison_manifest.csv
+!outputs/comparisons/controlled_v1_v2_historical_v3_grid.jpg
 
-# Retain individual comparison images
-!outputs/comparisons/images/
-outputs/comparisons/images/*
-!outputs/comparisons/images/*.png
+# Exclude large PNG grids
+outputs/comparisons/controlled_v1_v2_historical_v3_grid.png
+outputs/comparisons/controlled_v1_v2_grid.png
 
 # Retain final controlled V1 samples
 !outputs_controlled/baseline_v1/

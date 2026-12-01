@@ -6,8 +6,8 @@ import matplotlib.pyplot as plt
 # Project paths
 ROOT = Path(__file__).resolve().parents[1]
 
-V1_PATH = ROOT / "checkpoints_controlled/baseline_v1/history.csv"
-V2_PATH = ROOT / "checkpoints_controlled/baseline_v2/history.csv"
+V1_PATH = ROOT / "results/controlled_histories/controlled_v1_history.csv"
+V2_PATH = ROOT / "results/controlled_histories/controlled_v2_history.csv"
 
 OUTPUT_DIR = ROOT / "outputs/plots"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
